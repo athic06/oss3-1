@@ -1,4 +1,3 @@
 hanyang
 university
-ericagit 
-ai
+erica
